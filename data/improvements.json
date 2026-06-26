@@ -1,0 +1,50 @@
+[
+  {
+    "id": "improve-passkeys-enterprise",
+    "category": "Phishing-resistant auth",
+    "title": "Enterprise passkeys and device-bound credentials are becoming easier to deploy",
+    "vendor": "Microsoft / FIDO ecosystem",
+    "whyItMatters": "Passkeys reduce reliance on reusable passwords and shared secrets, which directly lowers phishing and credential-stuffing risk.",
+    "securityAction": "Pilot passkeys for privileged and high-risk user groups; confirm recovery, device loss, and break-glass flows before broad rollout.",
+    "maturity": "preview",
+    "sourceUrl": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-enable-passkey-fido2",
+    "sourceName": "Microsoft Entra docs",
+    "publishedAt": "2026-03-12T00:00:00.000Z"
+  },
+  {
+    "id": "improve-conditional-access-optimization",
+    "category": "Policy hardening",
+    "title": "Conditional Access tuning is moving from manual policy review to assisted optimization",
+    "vendor": "Microsoft Entra",
+    "whyItMatters": "Complex Conditional Access estates drift over time; assisted policy review can expose baseline gaps, duplicate rules, and risky exclusions faster.",
+    "securityAction": "Review CA policies for emergency-access exclusions, legacy-auth blocks, impossible-travel handling, and staged rollout coverage.",
+    "maturity": "emerging",
+    "sourceUrl": "https://arxiv.org/abs/2511.13865",
+    "sourceName": "Research paper",
+    "publishedAt": "2025-11-17T00:00:00.000Z"
+  },
+  {
+    "id": "improve-zero-knowledge-biometrics",
+    "category": "Continuous assurance",
+    "title": "Privacy-preserving biometric re-verification is gaining traction for workforce identity",
+    "vendor": "Ping Identity / Keyless",
+    "whyItMatters": "Continuous or step-up verification can reduce account takeover risk without storing retrievable biometric templates.",
+    "securityAction": "Evaluate for high-risk workforce actions such as admin elevation, wire approvals, helpdesk resets, and sensitive app access.",
+    "maturity": "available",
+    "sourceUrl": "https://www.pingidentity.com/en/company/press-releases/2025/ping-identity-acquires-keyless.html",
+    "sourceName": "Ping Identity",
+    "publishedAt": "2025-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "improve-passkey-adoption-measurement",
+    "category": "Program measurement",
+    "title": "Passkey adoption measurement is becoming a practical identity-program metric",
+    "vendor": "WebAuthn ecosystem",
+    "whyItMatters": "Security teams need to know where passkeys are actually enabled, where fallback passwords remain, and where IdP-mediated login hides real coverage.",
+    "securityAction": "Track passkey enrollment, fallback password use, authentication method strength, and high-value app coverage as identity KPIs.",
+    "maturity": "emerging",
+    "sourceUrl": "https://arxiv.org/abs/2602.15135",
+    "sourceName": "Research paper",
+    "publishedAt": "2026-02-16T00:00:00.000Z"
+  }
+]

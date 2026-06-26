@@ -1,0 +1,9 @@
+.git
+.github
+.next
+node_modules
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+README.md
