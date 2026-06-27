@@ -3,7 +3,7 @@ import { fetchFeedItems } from "@/lib/feeds";
 import { listVulnerabilities, upsertVulnerabilities } from "@/lib/store";
 import { prioritizeTriageCandidates, triageFeedItems } from "@/lib/triage";
 
-export const maxDuration = 60;
+export const maxDuration = 300;
 
 export async function POST() {
   try {
