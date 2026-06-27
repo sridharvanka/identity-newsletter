@@ -8,7 +8,7 @@
     "lint": "eslint ."
   },
   "engines": {
-    "node": "20.x"
+    "node": "24.x"
   },
   "dependencies": {
     "next": "^15.5.19",
